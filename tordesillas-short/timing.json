@@ -1,0 +1,870 @@
+{
+ "words": [
+  {
+   "w": "brazil",
+   "raw": "Brazil",
+   "t": 0.07,
+   "f": 2,
+   "span": 0
+  },
+  {
+   "w": "speaks",
+   "raw": "speaks",
+   "t": 0.55,
+   "f": 16,
+   "span": 0
+  },
+  {
+   "w": "portuguese",
+   "raw": "Portuguese.",
+   "t": 0.79,
+   "f": 24,
+   "span": 0
+  },
+  {
+   "w": "its",
+   "raw": "Its",
+   "t": 1.94,
+   "f": 58,
+   "span": 1
+  },
+  {
+   "w": "neighbors",
+   "raw": "neighbors",
+   "t": 2.162,
+   "f": 65,
+   "span": 1
+  },
+  {
+   "w": "speak",
+   "raw": "speak",
+   "t": 2.605,
+   "f": 78,
+   "span": 1
+  },
+  {
+   "w": "spanish",
+   "raw": "Spanish.",
+   "t": 2.827,
+   "f": 85,
+   "span": 1
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 3.69,
+   "f": 111,
+   "span": 2
+  },
+  {
+   "w": "story",
+   "raw": "story",
+   "t": 3.872,
+   "f": 116,
+   "span": 2
+  },
+  {
+   "w": "starts",
+   "raw": "starts",
+   "t": 4.235,
+   "f": 127,
+   "span": 2
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 4.417,
+   "f": 133,
+   "span": 2
+  },
+  {
+   "w": "1492",
+   "raw": "1492,",
+   "t": 4.599,
+   "f": 138,
+   "span": 2
+  },
+  {
+   "w": "when",
+   "raw": "when",
+   "t": 5.84,
+   "f": 175,
+   "span": 3
+  },
+  {
+   "w": "columbus",
+   "raw": "Columbus",
+   "t": 6.055,
+   "f": 182,
+   "span": 3
+  },
+  {
+   "w": "sailed",
+   "raw": "sailed",
+   "t": 6.7,
+   "f": 201,
+   "span": 3
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 6.915,
+   "f": 207,
+   "span": 3
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 7.13,
+   "f": 214,
+   "span": 3
+  },
+  {
+   "w": "spain",
+   "raw": "Spain.",
+   "t": 7.345,
+   "f": 220,
+   "span": 3
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 8.0,
+   "f": 240,
+   "span": 4
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 8.191,
+   "f": 246,
+   "span": 4
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 8.381,
+   "f": 251,
+   "span": 4
+  },
+  {
+   "w": "argued",
+   "raw": "argued",
+   "t": 8.954,
+   "f": 269,
+   "span": 4
+  },
+  {
+   "w": "over",
+   "raw": "over",
+   "t": 9.335,
+   "f": 280,
+   "span": 4
+  },
+  {
+   "w": "who",
+   "raw": "who",
+   "t": 9.716,
+   "f": 291,
+   "span": 4
+  },
+  {
+   "w": "owned",
+   "raw": "owned",
+   "t": 9.907,
+   "f": 297,
+   "span": 4
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 10.098,
+   "f": 303,
+   "span": 4
+  },
+  {
+   "w": "new",
+   "raw": "new",
+   "t": 10.289,
+   "f": 309,
+   "span": 4
+  },
+  {
+   "w": "lands",
+   "raw": "lands.",
+   "t": 10.479,
+   "f": 314,
+   "span": 4
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 11.1,
+   "f": 333,
+   "span": 5
+  },
+  {
+   "w": "1493",
+   "raw": "1493,",
+   "t": 11.273,
+   "f": 338,
+   "span": 5
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 12.56,
+   "f": 377,
+   "span": 6
+  },
+  {
+   "w": "pope",
+   "raw": "Pope",
+   "t": 12.761,
+   "f": 383,
+   "span": 6
+  },
+  {
+   "w": "drew",
+   "raw": "drew",
+   "t": 12.961,
+   "f": 389,
+   "span": 6
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 13.162,
+   "f": 395,
+   "span": 6
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 13.363,
+   "f": 401,
+   "span": 6
+  },
+  {
+   "w": "100",
+   "raw": "100",
+   "t": 13.564,
+   "f": 407,
+   "span": 6
+  },
+  {
+   "w": "leagues",
+   "raw": "leagues",
+   "t": 14.166,
+   "f": 425,
+   "span": 6
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 14.366,
+   "f": 431,
+   "span": 6
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 14.567,
+   "f": 437,
+   "span": 6
+  },
+  {
+   "w": "cape",
+   "raw": "Cape",
+   "t": 14.768,
+   "f": 443,
+   "span": 6
+  },
+  {
+   "w": "verde",
+   "raw": "Verde.",
+   "t": 14.969,
+   "f": 449,
+   "span": 6
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 15.8,
+   "f": 474,
+   "span": 7
+  },
+  {
+   "w": "got",
+   "raw": "got",
+   "t": 16.043,
+   "f": 481,
+   "span": 7
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 16.285,
+   "f": 489,
+   "span": 7
+  },
+  {
+   "w": "west",
+   "raw": "west.",
+   "t": 16.527,
+   "f": 496,
+   "span": 7
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 17.2,
+   "f": 516,
+   "span": 8
+  },
+  {
+   "w": "got",
+   "raw": "got",
+   "t": 17.765,
+   "f": 533,
+   "span": 8
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 17.953,
+   "f": 539,
+   "span": 8
+  },
+  {
+   "w": "east",
+   "raw": "east.",
+   "t": 18.142,
+   "f": 544,
+   "span": 8
+  },
+  {
+   "w": "portugals",
+   "raw": "Portugal's",
+   "t": 18.77,
+   "f": 563,
+   "span": 9
+  },
+  {
+   "w": "king",
+   "raw": "king",
+   "t": 19.25,
+   "f": 578,
+   "span": 9
+  },
+  {
+   "w": "hated",
+   "raw": "hated",
+   "t": 19.41,
+   "f": 582,
+   "span": 9
+  },
+  {
+   "w": "it",
+   "raw": "it,",
+   "t": 19.73,
+   "f": 592,
+   "span": 9
+  },
+  {
+   "w": "wanting",
+   "raw": "wanting",
+   "t": 20.1,
+   "f": 603,
+   "span": 10
+  },
+  {
+   "w": "more",
+   "raw": "more",
+   "t": 20.486,
+   "f": 615,
+   "span": 10
+  },
+  {
+   "w": "atlantic",
+   "raw": "Atlantic",
+   "t": 20.679,
+   "f": 620,
+   "span": 10
+  },
+  {
+   "w": "room",
+   "raw": "room.",
+   "t": 21.257,
+   "f": 638,
+   "span": 10
+  },
+  {
+   "w": "so",
+   "raw": "So",
+   "t": 21.88,
+   "f": 656,
+   "span": 11
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 22.078,
+   "f": 662,
+   "span": 11
+  },
+  {
+   "w": "june",
+   "raw": "June",
+   "t": 22.276,
+   "f": 668,
+   "span": 11
+  },
+  {
+   "w": "1494",
+   "raw": "1494,",
+   "t": 22.473,
+   "f": 674,
+   "span": 11
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 23.92,
+   "f": 718,
+   "span": 12
+  },
+  {
+   "w": "tordesillas",
+   "raw": "Tordesillas,",
+   "t": 24.066,
+   "f": 722,
+   "span": 12
+  },
+  {
+   "w": "they",
+   "raw": "they",
+   "t": 24.83,
+   "f": 745,
+   "span": 13
+  },
+  {
+   "w": "moved",
+   "raw": "moved",
+   "t": 25.053,
+   "f": 752,
+   "span": 13
+  },
+  {
+   "w": "it",
+   "raw": "it.",
+   "t": 25.277,
+   "f": 758,
+   "span": 13
+  },
+  {
+   "w": "370",
+   "raw": "370",
+   "t": 25.92,
+   "f": 778,
+   "span": 14
+  },
+  {
+   "w": "leagues",
+   "raw": "leagues",
+   "t": 27.13,
+   "f": 814,
+   "span": 14
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 27.332,
+   "f": 820,
+   "span": 14
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 27.533,
+   "f": 826,
+   "span": 14
+  },
+  {
+   "w": "cape",
+   "raw": "Cape",
+   "t": 27.735,
+   "f": 832,
+   "span": 14
+  },
+  {
+   "w": "verde",
+   "raw": "Verde.",
+   "t": 27.937,
+   "f": 838,
+   "span": 14
+  },
+  {
+   "w": "neither",
+   "raw": "Neither",
+   "t": 28.78,
+   "f": 863,
+   "span": 15
+  },
+  {
+   "w": "kingdom",
+   "raw": "kingdom",
+   "t": 29.177,
+   "f": 875,
+   "span": 15
+  },
+  {
+   "w": "knew",
+   "raw": "knew",
+   "t": 29.575,
+   "f": 887,
+   "span": 15
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 29.773,
+   "f": 893,
+   "span": 15
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 29.972,
+   "f": 899,
+   "span": 15
+  },
+  {
+   "w": "sliced",
+   "raw": "sliced",
+   "t": 30.171,
+   "f": 905,
+   "span": 15
+  },
+  {
+   "w": "straight",
+   "raw": "straight",
+   "t": 30.369,
+   "f": 911,
+   "span": 15
+  },
+  {
+   "w": "through",
+   "raw": "through",
+   "t": 30.568,
+   "f": 917,
+   "span": 15
+  },
+  {
+   "w": "south",
+   "raw": "South",
+   "t": 30.767,
+   "f": 923,
+   "span": 15
+  },
+  {
+   "w": "america",
+   "raw": "America.",
+   "t": 30.965,
+   "f": 929,
+   "span": 15
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 32.2,
+   "f": 966,
+   "span": 16
+  },
+  {
+   "w": "1500",
+   "raw": "1500,",
+   "t": 32.374,
+   "f": 971,
+   "span": 16
+  },
+  {
+   "w": "portuguese",
+   "raw": "Portuguese",
+   "t": 33.25,
+   "f": 998,
+   "span": 17
+  },
+  {
+   "w": "ships",
+   "raw": "ships",
+   "t": 33.873,
+   "f": 1016,
+   "span": 17
+  },
+  {
+   "w": "reached",
+   "raw": "reached",
+   "t": 34.08,
+   "f": 1022,
+   "span": 17
+  },
+  {
+   "w": "brazil",
+   "raw": "Brazil",
+   "t": 34.495,
+   "f": 1035,
+   "span": 17
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 34.91,
+   "f": 1047,
+   "span": 17
+  },
+  {
+   "w": "claimed",
+   "raw": "claimed",
+   "t": 35.118,
+   "f": 1054,
+   "span": 17
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 35.325,
+   "f": 1060,
+   "span": 17
+  },
+  {
+   "w": "coast",
+   "raw": "coast.",
+   "t": 35.533,
+   "f": 1066,
+   "span": 17
+  },
+  {
+   "w": "settlers",
+   "raw": "Settlers",
+   "t": 36.17,
+   "f": 1085,
+   "span": 18
+  },
+  {
+   "w": "later",
+   "raw": "later",
+   "t": 36.608,
+   "f": 1098,
+   "span": 18
+  },
+  {
+   "w": "pushed",
+   "raw": "pushed",
+   "t": 37.045,
+   "f": 1111,
+   "span": 18
+  },
+  {
+   "w": "past",
+   "raw": "past",
+   "t": 37.264,
+   "f": 1118,
+   "span": 18
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 37.483,
+   "f": 1124,
+   "span": 18
+  },
+  {
+   "w": "line",
+   "raw": "line.",
+   "t": 37.701,
+   "f": 1131,
+   "span": 18
+  },
+  {
+   "w": "and",
+   "raw": "And",
+   "t": 38.37,
+   "f": 1151,
+   "span": 19
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 38.579,
+   "f": 1157,
+   "span": 19
+  },
+  {
+   "w": "1494",
+   "raw": "1494",
+   "t": 38.788,
+   "f": 1164,
+   "span": 19
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 40.041,
+   "f": 1201,
+   "span": 19
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 40.249,
+   "f": 1207,
+   "span": 19
+  },
+  {
+   "w": "why",
+   "raw": "why",
+   "t": 40.458,
+   "f": 1214,
+   "span": 19
+  },
+  {
+   "w": "brazil",
+   "raw": "Brazil",
+   "t": 40.667,
+   "f": 1220,
+   "span": 19
+  },
+  {
+   "w": "speaks",
+   "raw": "speaks",
+   "t": 41.085,
+   "f": 1233,
+   "span": 19
+  },
+  {
+   "w": "portuguese",
+   "raw": "Portuguese.",
+   "t": 41.294,
+   "f": 1239,
+   "span": 19
+  }
+ ],
+ "beats": [
+  0,
+  2,
+  4,
+  5,
+  7,
+  9,
+  11,
+  14,
+  15,
+  16,
+  18,
+  19
+ ],
+ "spans": [
+  [
+   0.07,
+   1.51,
+   "Brazil speaks Portuguese."
+  ],
+  [
+   1.94,
+   3.27,
+   "Its neighbors speak Spanish."
+  ],
+  [
+   3.69,
+   5.69,
+   "The story starts in 1492,"
+  ],
+  [
+   5.84,
+   7.56,
+   "when Columbus sailed west for Spain."
+  ],
+  [
+   8.0,
+   10.67,
+   "Spain and Portugal argued over who owned the new lands."
+  ],
+  [
+   11.1,
+   12.31,
+   "In 1493,"
+  ],
+  [
+   12.56,
+   15.37,
+   "the Pope drew a line 100 leagues west of Cape Verde."
+  ],
+  [
+   15.8,
+   16.77,
+   "Spain got the west."
+  ],
+  [
+   17.2,
+   18.33,
+   "Portugal got the east."
+  ],
+  [
+   18.77,
+   19.89,
+   "Portugal's king hated it,"
+  ],
+  [
+   20.1,
+   21.45,
+   "wanting more Atlantic room."
+  ],
+  [
+   21.88,
+   23.66,
+   "So in June 1494,"
+  ],
+  [
+   23.92,
+   24.65,
+   "in Tordesillas,"
+  ],
+  [
+   24.83,
+   25.5,
+   "they moved it."
+  ],
+  [
+   25.92,
+   28.34,
+   "370 leagues west of Cape Verde."
+  ],
+  [
+   28.78,
+   31.76,
+   "Neither kingdom knew that line sliced straight through South America."
+  ],
+  [
+   32.2,
+   33.07,
+   "In 1500,"
+  ],
+  [
+   33.25,
+   35.74,
+   "Portuguese ships reached Brazil and claimed the coast."
+  ],
+  [
+   36.17,
+   37.92,
+   "Settlers later pushed past that line."
+  ],
+  [
+   38.37,
+   41.92,
+   "And that 1494 line is why Brazil speaks Portuguese."
+  ]
+ ],
+ "duration": 42.0
+}

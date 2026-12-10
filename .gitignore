@@ -1,0 +1,29 @@
+# Video & large generated media
+*.mp4
+*.mov
+*.mkv
+*.avi
+**/out/
+**/vo.wav
+**/vo_raw.mp3
+
+# Caches & temporary QC renders
+**/atlas_cache/
+**/__pycache__/
+*.py[cod]
+**/qc*.png
+**/out_atlas_preview.png
+
+# Credentials & environment secrets
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

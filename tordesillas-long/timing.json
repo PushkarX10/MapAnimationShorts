@@ -1,0 +1,2761 @@
+{
+ "words": [
+  {
+   "w": "brazil",
+   "raw": "Brazil",
+   "t": 0.05,
+   "f": 2,
+   "span": 0
+  },
+  {
+   "w": "speaks",
+   "raw": "speaks",
+   "t": 0.52,
+   "f": 16,
+   "span": 0
+  },
+  {
+   "w": "portuguese",
+   "raw": "Portuguese.",
+   "t": 0.755,
+   "f": 23,
+   "span": 0
+  },
+  {
+   "w": "almost",
+   "raw": "Almost",
+   "t": 1.92,
+   "f": 58,
+   "span": 1
+  },
+  {
+   "w": "every",
+   "raw": "every",
+   "t": 2.214,
+   "f": 66,
+   "span": 1
+  },
+  {
+   "w": "other",
+   "raw": "other",
+   "t": 2.656,
+   "f": 80,
+   "span": 1
+  },
+  {
+   "w": "country",
+   "raw": "country",
+   "t": 2.951,
+   "f": 89,
+   "span": 1
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 3.245,
+   "f": 97,
+   "span": 1
+  },
+  {
+   "w": "south",
+   "raw": "South",
+   "t": 3.392,
+   "f": 102,
+   "span": 1
+  },
+  {
+   "w": "america",
+   "raw": "America",
+   "t": 3.539,
+   "f": 106,
+   "span": 1
+  },
+  {
+   "w": "speaks",
+   "raw": "speaks",
+   "t": 4.128,
+   "f": 124,
+   "span": 1
+  },
+  {
+   "w": "spanish",
+   "raw": "Spanish.",
+   "t": 4.276,
+   "f": 128,
+   "span": 1
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 5.03,
+   "f": 151,
+   "span": 2
+  },
+  {
+   "w": "reason",
+   "raw": "reason",
+   "t": 5.208,
+   "f": 156,
+   "span": 2
+  },
+  {
+   "w": "starts",
+   "raw": "starts",
+   "t": 5.565,
+   "f": 167,
+   "span": 2
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 5.743,
+   "f": 172,
+   "span": 2
+  },
+  {
+   "w": "1492",
+   "raw": "1492,",
+   "t": 5.921,
+   "f": 178,
+   "span": 2
+  },
+  {
+   "w": "when",
+   "raw": "when",
+   "t": 7.14,
+   "f": 214,
+   "span": 3
+  },
+  {
+   "w": "christopher",
+   "raw": "Christopher",
+   "t": 7.317,
+   "f": 220,
+   "span": 3
+  },
+  {
+   "w": "columbus",
+   "raw": "Columbus",
+   "t": 7.847,
+   "f": 235,
+   "span": 3
+  },
+  {
+   "w": "sailed",
+   "raw": "sailed",
+   "t": 8.377,
+   "f": 251,
+   "span": 3
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 8.73,
+   "f": 262,
+   "span": 3
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 8.907,
+   "f": 267,
+   "span": 3
+  },
+  {
+   "w": "spain",
+   "raw": "Spain.",
+   "t": 9.083,
+   "f": 272,
+   "span": 3
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 9.73,
+   "f": 292,
+   "span": 4
+  },
+  {
+   "w": "had",
+   "raw": "had",
+   "t": 10.192,
+   "f": 306,
+   "span": 4
+  },
+  {
+   "w": "already",
+   "raw": "already",
+   "t": 10.346,
+   "f": 310,
+   "span": 4
+  },
+  {
+   "w": "spent",
+   "raw": "spent",
+   "t": 10.807,
+   "f": 324,
+   "span": 4
+  },
+  {
+   "w": "decades",
+   "raw": "decades",
+   "t": 10.961,
+   "f": 329,
+   "span": 4
+  },
+  {
+   "w": "exploring",
+   "raw": "exploring",
+   "t": 11.423,
+   "f": 343,
+   "span": 4
+  },
+  {
+   "w": "africas",
+   "raw": "Africa's",
+   "t": 11.884,
+   "f": 357,
+   "span": 4
+  },
+  {
+   "w": "coast",
+   "raw": "coast,",
+   "t": 12.346,
+   "f": 370,
+   "span": 4
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 12.71,
+   "f": 381,
+   "span": 5
+  },
+  {
+   "w": "both",
+   "raw": "both",
+   "t": 12.877,
+   "f": 386,
+   "span": 5
+  },
+  {
+   "w": "kingdoms",
+   "raw": "kingdoms",
+   "t": 13.044,
+   "f": 391,
+   "span": 5
+  },
+  {
+   "w": "claimed",
+   "raw": "claimed",
+   "t": 13.378,
+   "f": 401,
+   "span": 5
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 13.712,
+   "f": 411,
+   "span": 5
+  },
+  {
+   "w": "new",
+   "raw": "new",
+   "t": 13.878,
+   "f": 416,
+   "span": 5
+  },
+  {
+   "w": "atlantic",
+   "raw": "Atlantic",
+   "t": 14.045,
+   "f": 421,
+   "span": 5
+  },
+  {
+   "w": "routes",
+   "raw": "routes.",
+   "t": 14.546,
+   "f": 436,
+   "span": 5
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 15.34,
+   "f": 460,
+   "span": 6
+  },
+  {
+   "w": "may",
+   "raw": "May",
+   "t": 15.523,
+   "f": 466,
+   "span": 6
+  },
+  {
+   "w": "1493",
+   "raw": "1493,",
+   "t": 15.705,
+   "f": 471,
+   "span": 6
+  },
+  {
+   "w": "pope",
+   "raw": "Pope",
+   "t": 16.95,
+   "f": 508,
+   "span": 7
+  },
+  {
+   "w": "alexander",
+   "raw": "Alexander",
+   "t": 17.131,
+   "f": 514,
+   "span": 7
+  },
+  {
+   "w": "vi",
+   "raw": "VI",
+   "t": 17.855,
+   "f": 536,
+   "span": 7
+  },
+  {
+   "w": "tried",
+   "raw": "tried",
+   "t": 18.036,
+   "f": 541,
+   "span": 7
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 18.217,
+   "f": 547,
+   "span": 7
+  },
+  {
+   "w": "settle",
+   "raw": "settle",
+   "t": 18.398,
+   "f": 552,
+   "span": 7
+  },
+  {
+   "w": "it",
+   "raw": "it,",
+   "t": 18.579,
+   "f": 557,
+   "span": 7
+  },
+  {
+   "w": "drawing",
+   "raw": "drawing",
+   "t": 19.02,
+   "f": 571,
+   "span": 8
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 19.417,
+   "f": 583,
+   "span": 8
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 19.615,
+   "f": 588,
+   "span": 8
+  },
+  {
+   "w": "100",
+   "raw": "100",
+   "t": 19.814,
+   "f": 594,
+   "span": 8
+  },
+  {
+   "w": "leagues",
+   "raw": "leagues",
+   "t": 20.409,
+   "f": 612,
+   "span": 8
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 20.806,
+   "f": 624,
+   "span": 8
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 21.005,
+   "f": 630,
+   "span": 8
+  },
+  {
+   "w": "cape",
+   "raw": "Cape",
+   "t": 21.203,
+   "f": 636,
+   "span": 8
+  },
+  {
+   "w": "verde",
+   "raw": "Verde.",
+   "t": 21.402,
+   "f": 642,
+   "span": 8
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 22.07,
+   "f": 662,
+   "span": 9
+  },
+  {
+   "w": "got",
+   "raw": "got",
+   "t": 22.238,
+   "f": 667,
+   "span": 9
+  },
+  {
+   "w": "everything",
+   "raw": "everything",
+   "t": 22.406,
+   "f": 672,
+   "span": 9
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 23.078,
+   "f": 692,
+   "span": 9
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 23.246,
+   "f": 697,
+   "span": 9
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 23.414,
+   "f": 702,
+   "span": 9
+  },
+  {
+   "w": "line",
+   "raw": "line.",
+   "t": 23.582,
+   "f": 707,
+   "span": 9
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 24.22,
+   "f": 727,
+   "span": 10
+  },
+  {
+   "w": "got",
+   "raw": "got",
+   "t": 24.78,
+   "f": 743,
+   "span": 10
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 24.967,
+   "f": 749,
+   "span": 10
+  },
+  {
+   "w": "east",
+   "raw": "east.",
+   "t": 25.153,
+   "f": 755,
+   "span": 10
+  },
+  {
+   "w": "portugals",
+   "raw": "Portugal's",
+   "t": 25.8,
+   "f": 774,
+   "span": 11
+  },
+  {
+   "w": "king",
+   "raw": "King",
+   "t": 26.436,
+   "f": 793,
+   "span": 11
+  },
+  {
+   "w": "john",
+   "raw": "John",
+   "t": 26.648,
+   "f": 799,
+   "span": 11
+  },
+  {
+   "w": "ii",
+   "raw": "II",
+   "t": 26.86,
+   "f": 806,
+   "span": 11
+  },
+  {
+   "w": "hated",
+   "raw": "hated",
+   "t": 27.072,
+   "f": 812,
+   "span": 11
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 27.496,
+   "f": 825,
+   "span": 11
+  },
+  {
+   "w": "deal",
+   "raw": "deal,",
+   "t": 27.708,
+   "f": 831,
+   "span": 11
+  },
+  {
+   "w": "wanting",
+   "raw": "wanting",
+   "t": 28.11,
+   "f": 843,
+   "span": 12
+  },
+  {
+   "w": "more",
+   "raw": "more",
+   "t": 28.477,
+   "f": 854,
+   "span": 12
+  },
+  {
+   "w": "ocean",
+   "raw": "ocean",
+   "t": 28.661,
+   "f": 860,
+   "span": 12
+  },
+  {
+   "w": "room",
+   "raw": "room",
+   "t": 29.028,
+   "f": 871,
+   "span": 12
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 29.212,
+   "f": 876,
+   "span": 12
+  },
+  {
+   "w": "round",
+   "raw": "round",
+   "t": 29.395,
+   "f": 882,
+   "span": 12
+  },
+  {
+   "w": "africa",
+   "raw": "Africa.",
+   "t": 29.579,
+   "f": 887,
+   "span": 12
+  },
+  {
+   "w": "on",
+   "raw": "On",
+   "t": 30.59,
+   "f": 918,
+   "span": 13
+  },
+  {
+   "w": "june",
+   "raw": "June",
+   "t": 30.85,
+   "f": 926,
+   "span": 13
+  },
+  {
+   "w": "7",
+   "raw": "7,",
+   "t": 31.11,
+   "f": 933,
+   "span": 13
+  },
+  {
+   "w": "1494",
+   "raw": "1494,",
+   "t": 31.62,
+   "f": 949,
+   "span": 14
+  },
+  {
+   "w": "diplomats",
+   "raw": "diplomats",
+   "t": 32.86,
+   "f": 986,
+   "span": 15
+  },
+  {
+   "w": "met",
+   "raw": "met",
+   "t": 33.357,
+   "f": 1001,
+   "span": 15
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 33.522,
+   "f": 1006,
+   "span": 15
+  },
+  {
+   "w": "tordesillas",
+   "raw": "Tordesillas,",
+   "t": 33.688,
+   "f": 1011,
+   "span": 15
+  },
+  {
+   "w": "spain",
+   "raw": "Spain,",
+   "t": 34.49,
+   "f": 1035,
+   "span": 16
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 35.08,
+   "f": 1052,
+   "span": 17
+  },
+  {
+   "w": "pushed",
+   "raw": "pushed",
+   "t": 35.274,
+   "f": 1058,
+   "span": 17
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 35.661,
+   "f": 1070,
+   "span": 17
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 35.855,
+   "f": 1076,
+   "span": 17
+  },
+  {
+   "w": "further",
+   "raw": "further",
+   "t": 36.049,
+   "f": 1081,
+   "span": 17
+  },
+  {
+   "w": "west",
+   "raw": "west.",
+   "t": 36.436,
+   "f": 1093,
+   "span": 17
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 37.09,
+   "f": 1113,
+   "span": 18
+  },
+  {
+   "w": "new",
+   "raw": "new",
+   "t": 37.275,
+   "f": 1118,
+   "span": 18
+  },
+  {
+   "w": "boundary",
+   "raw": "boundary",
+   "t": 37.46,
+   "f": 1124,
+   "span": 18
+  },
+  {
+   "w": "sat",
+   "raw": "sat",
+   "t": 38.015,
+   "f": 1140,
+   "span": 18
+  },
+  {
+   "w": "370",
+   "raw": "370",
+   "t": 38.2,
+   "f": 1146,
+   "span": 18
+  },
+  {
+   "w": "leagues",
+   "raw": "leagues",
+   "t": 39.31,
+   "f": 1179,
+   "span": 18
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 39.68,
+   "f": 1190,
+   "span": 18
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 39.865,
+   "f": 1196,
+   "span": 18
+  },
+  {
+   "w": "cape",
+   "raw": "Cape",
+   "t": 40.05,
+   "f": 1202,
+   "span": 18
+  },
+  {
+   "w": "verde",
+   "raw": "Verde,",
+   "t": 40.235,
+   "f": 1207,
+   "span": 18
+  },
+  {
+   "w": "roughly",
+   "raw": "roughly",
+   "t": 40.63,
+   "f": 1219,
+   "span": 19
+  },
+  {
+   "w": "2100",
+   "raw": "2,100",
+   "t": 40.947,
+   "f": 1228,
+   "span": 19
+  },
+  {
+   "w": "kilometers",
+   "raw": "kilometers",
+   "t": 41.897,
+   "f": 1257,
+   "span": 19
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 42.53,
+   "f": 1276,
+   "span": 19
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 42.847,
+   "f": 1285,
+   "span": 19
+  },
+  {
+   "w": "atlantic",
+   "raw": "Atlantic.",
+   "t": 43.005,
+   "f": 1290,
+   "span": 19
+  },
+  {
+   "w": "neither",
+   "raw": "Neither",
+   "t": 43.94,
+   "f": 1318,
+   "span": 20
+  },
+  {
+   "w": "kingdom",
+   "raw": "kingdom",
+   "t": 44.269,
+   "f": 1328,
+   "span": 20
+  },
+  {
+   "w": "realized",
+   "raw": "realized",
+   "t": 44.599,
+   "f": 1338,
+   "span": 20
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 45.093,
+   "f": 1353,
+   "span": 20
+  },
+  {
+   "w": "shifted",
+   "raw": "shifted",
+   "t": 45.257,
+   "f": 1358,
+   "span": 20
+  },
+  {
+   "w": "meridian",
+   "raw": "meridian",
+   "t": 45.586,
+   "f": 1368,
+   "span": 20
+  },
+  {
+   "w": "sliced",
+   "raw": "sliced",
+   "t": 46.245,
+   "f": 1387,
+   "span": 20
+  },
+  {
+   "w": "straight",
+   "raw": "straight",
+   "t": 46.574,
+   "f": 1397,
+   "span": 20
+  },
+  {
+   "w": "through",
+   "raw": "through",
+   "t": 46.739,
+   "f": 1402,
+   "span": 20
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 46.904,
+   "f": 1407,
+   "span": 20
+  },
+  {
+   "w": "eastern",
+   "raw": "eastern",
+   "t": 47.068,
+   "f": 1412,
+   "span": 20
+  },
+  {
+   "w": "bulge",
+   "raw": "bulge",
+   "t": 47.398,
+   "f": 1422,
+   "span": 20
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 47.562,
+   "f": 1427,
+   "span": 20
+  },
+  {
+   "w": "south",
+   "raw": "South",
+   "t": 47.727,
+   "f": 1432,
+   "span": 20
+  },
+  {
+   "w": "america",
+   "raw": "America.",
+   "t": 47.891,
+   "f": 1437,
+   "span": 20
+  },
+  {
+   "w": "six",
+   "raw": "Six",
+   "t": 49.02,
+   "f": 1471,
+   "span": 21
+  },
+  {
+   "w": "years",
+   "raw": "years",
+   "t": 49.538,
+   "f": 1486,
+   "span": 21
+  },
+  {
+   "w": "later",
+   "raw": "later,",
+   "t": 50.055,
+   "f": 1502,
+   "span": 21
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 51.31,
+   "f": 1539,
+   "span": 22
+  },
+  {
+   "w": "april",
+   "raw": "April",
+   "t": 51.485,
+   "f": 1545,
+   "span": 22
+  },
+  {
+   "w": "22",
+   "raw": "22,",
+   "t": 51.835,
+   "f": 1555,
+   "span": 22
+  },
+  {
+   "w": "1500",
+   "raw": "1500,",
+   "t": 52.25,
+   "f": 1568,
+   "span": 23
+  },
+  {
+   "w": "pedro",
+   "raw": "Pedro",
+   "t": 52.803,
+   "f": 1584,
+   "span": 23
+  },
+  {
+   "w": "alvares",
+   "raw": "Alvares",
+   "t": 53.079,
+   "f": 1592,
+   "span": 23
+  },
+  {
+   "w": "cabral",
+   "raw": "Cabral",
+   "t": 53.493,
+   "f": 1605,
+   "span": 23
+  },
+  {
+   "w": "reached",
+   "raw": "reached",
+   "t": 53.77,
+   "f": 1613,
+   "span": 23
+  },
+  {
+   "w": "porto",
+   "raw": "Porto",
+   "t": 54.046,
+   "f": 1621,
+   "span": 23
+  },
+  {
+   "w": "seguro",
+   "raw": "Seguro",
+   "t": 54.322,
+   "f": 1630,
+   "span": 23
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 54.737,
+   "f": 1642,
+   "span": 23
+  },
+  {
+   "w": "claimed",
+   "raw": "claimed",
+   "t": 54.875,
+   "f": 1646,
+   "span": 23
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 55.151,
+   "f": 1655,
+   "span": 23
+  },
+  {
+   "w": "coast",
+   "raw": "coast",
+   "t": 55.289,
+   "f": 1659,
+   "span": 23
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 55.427,
+   "f": 1663,
+   "span": 23
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal.",
+   "t": 55.566,
+   "f": 1667,
+   "span": 23
+  },
+  {
+   "w": "early",
+   "raw": "Early",
+   "t": 56.44,
+   "f": 1693,
+   "span": 24
+  },
+  {
+   "w": "settlements",
+   "raw": "settlements",
+   "t": 56.773,
+   "f": 1703,
+   "span": 24
+  },
+  {
+   "w": "clung",
+   "raw": "clung",
+   "t": 57.273,
+   "f": 1718,
+   "span": 24
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 57.44,
+   "f": 1723,
+   "span": 24
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 57.607,
+   "f": 1728,
+   "span": 24
+  },
+  {
+   "w": "shore",
+   "raw": "shore,",
+   "t": 57.773,
+   "f": 1733,
+   "span": 24
+  },
+  {
+   "w": "because",
+   "raw": "because",
+   "t": 58.13,
+   "f": 1744,
+   "span": 25
+  },
+  {
+   "w": "everything",
+   "raw": "everything",
+   "t": 58.413,
+   "f": 1752,
+   "span": 25
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 58.98,
+   "f": 1769,
+   "span": 25
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 59.122,
+   "f": 1774,
+   "span": 25
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 59.263,
+   "f": 1778,
+   "span": 25
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 59.405,
+   "f": 1782,
+   "span": 25
+  },
+  {
+   "w": "legally",
+   "raw": "legally",
+   "t": 59.547,
+   "f": 1786,
+   "span": 25
+  },
+  {
+   "w": "belonged",
+   "raw": "belonged",
+   "t": 59.972,
+   "f": 1799,
+   "span": 25
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 60.397,
+   "f": 1812,
+   "span": 25
+  },
+  {
+   "w": "spain",
+   "raw": "Spain.",
+   "t": 60.538,
+   "f": 1816,
+   "span": 25
+  },
+  {
+   "w": "then",
+   "raw": "Then",
+   "t": 61.14,
+   "f": 1834,
+   "span": 26
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 61.304,
+   "f": 1839,
+   "span": 26
+  },
+  {
+   "w": "1519",
+   "raw": "1519,",
+   "t": 61.468,
+   "f": 1844,
+   "span": 26
+  },
+  {
+   "w": "ferdinand",
+   "raw": "Ferdinand",
+   "t": 62.62,
+   "f": 1879,
+   "span": 27
+  },
+  {
+   "w": "magellan",
+   "raw": "Magellan",
+   "t": 63.172,
+   "f": 1895,
+   "span": 27
+  },
+  {
+   "w": "sailed",
+   "raw": "sailed",
+   "t": 63.723,
+   "f": 1912,
+   "span": 27
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 64.091,
+   "f": 1923,
+   "span": 27
+  },
+  {
+   "w": "from",
+   "raw": "from",
+   "t": 64.275,
+   "f": 1928,
+   "span": 27
+  },
+  {
+   "w": "seville",
+   "raw": "Seville",
+   "t": 64.459,
+   "f": 1934,
+   "span": 27
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 64.827,
+   "f": 1945,
+   "span": 27
+  },
+  {
+   "w": "find",
+   "raw": "find",
+   "t": 65.011,
+   "f": 1950,
+   "span": 27
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 65.195,
+   "f": 1956,
+   "span": 27
+  },
+  {
+   "w": "back",
+   "raw": "back",
+   "t": 65.379,
+   "f": 1961,
+   "span": 27
+  },
+  {
+   "w": "door",
+   "raw": "door",
+   "t": 65.563,
+   "f": 1967,
+   "span": 27
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 65.747,
+   "f": 1972,
+   "span": 27
+  },
+  {
+   "w": "asias",
+   "raw": "Asia's",
+   "t": 65.93,
+   "f": 1978,
+   "span": 27
+  },
+  {
+   "w": "spice",
+   "raw": "Spice",
+   "t": 66.298,
+   "f": 1989,
+   "span": 27
+  },
+  {
+   "w": "islands",
+   "raw": "Islands.",
+   "t": 66.482,
+   "f": 1994,
+   "span": 27
+  },
+  {
+   "w": "his",
+   "raw": "His",
+   "t": 67.31,
+   "f": 2019,
+   "span": 28
+  },
+  {
+   "w": "fleet",
+   "raw": "fleet",
+   "t": 67.479,
+   "f": 2024,
+   "span": 28
+  },
+  {
+   "w": "threaded",
+   "raw": "threaded",
+   "t": 67.649,
+   "f": 2029,
+   "span": 28
+  },
+  {
+   "w": "south",
+   "raw": "South",
+   "t": 67.988,
+   "f": 2040,
+   "span": 28
+  },
+  {
+   "w": "americas",
+   "raw": "America's",
+   "t": 68.157,
+   "f": 2045,
+   "span": 28
+  },
+  {
+   "w": "southern",
+   "raw": "southern",
+   "t": 68.835,
+   "f": 2065,
+   "span": 28
+  },
+  {
+   "w": "strait",
+   "raw": "strait",
+   "t": 69.174,
+   "f": 2075,
+   "span": 28
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 69.343,
+   "f": 2080,
+   "span": 28
+  },
+  {
+   "w": "1520",
+   "raw": "1520,",
+   "t": 69.513,
+   "f": 2085,
+   "span": 28
+  },
+  {
+   "w": "crossed",
+   "raw": "crossed",
+   "t": 70.56,
+   "f": 2117,
+   "span": 29
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 70.823,
+   "f": 2125,
+   "span": 29
+  },
+  {
+   "w": "pacific",
+   "raw": "Pacific,",
+   "t": 70.955,
+   "f": 2129,
+   "span": 29
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 71.58,
+   "f": 2147,
+   "span": 30
+  },
+  {
+   "w": "reached",
+   "raw": "reached",
+   "t": 71.746,
+   "f": 2152,
+   "span": 30
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 72.077,
+   "f": 2162,
+   "span": 30
+  },
+  {
+   "w": "philippines",
+   "raw": "Philippines",
+   "t": 72.243,
+   "f": 2167,
+   "span": 30
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 72.74,
+   "f": 2182,
+   "span": 30
+  },
+  {
+   "w": "1521",
+   "raw": "1521.",
+   "t": 72.906,
+   "f": 2187,
+   "span": 30
+  },
+  {
+   "w": "magellan",
+   "raw": "Magellan",
+   "t": 74.36,
+   "f": 2231,
+   "span": 31
+  },
+  {
+   "w": "was",
+   "raw": "was",
+   "t": 75.44,
+   "f": 2263,
+   "span": 31
+  },
+  {
+   "w": "killed",
+   "raw": "killed",
+   "t": 75.8,
+   "f": 2274,
+   "span": 31
+  },
+  {
+   "w": "there",
+   "raw": "there,",
+   "t": 76.52,
+   "f": 2296,
+   "span": 31
+  },
+  {
+   "w": "yet",
+   "raw": "yet",
+   "t": 77.12,
+   "f": 2314,
+   "span": 32
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 77.238,
+   "f": 2317,
+   "span": 32
+  },
+  {
+   "w": "surviving",
+   "raw": "surviving",
+   "t": 77.474,
+   "f": 2324,
+   "span": 32
+  },
+  {
+   "w": "ship",
+   "raw": "ship,",
+   "t": 77.828,
+   "f": 2335,
+   "span": 32
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 77.946,
+   "f": 2338,
+   "span": 32
+  },
+  {
+   "w": "victoria",
+   "raw": "Victoria,",
+   "t": 78.065,
+   "f": 2342,
+   "span": 32
+  },
+  {
+   "w": "reached",
+   "raw": "reached",
+   "t": 78.537,
+   "f": 2356,
+   "span": 32
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 78.773,
+   "f": 2363,
+   "span": 32
+  },
+  {
+   "w": "moluccas",
+   "raw": "Moluccas",
+   "t": 78.891,
+   "f": 2367,
+   "span": 32
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 79.245,
+   "f": 2377,
+   "span": 32
+  },
+  {
+   "w": "returned",
+   "raw": "returned",
+   "t": 79.363,
+   "f": 2381,
+   "span": 32
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 79.717,
+   "f": 2392,
+   "span": 32
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 79.835,
+   "f": 2395,
+   "span": 32
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 79.954,
+   "f": 2399,
+   "span": 32
+  },
+  {
+   "w": "1522",
+   "raw": "1522.",
+   "t": 80.072,
+   "f": 2402,
+   "span": 32
+  },
+  {
+   "w": "now",
+   "raw": "Now",
+   "t": 81.24,
+   "f": 2437,
+   "span": 33
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 81.409,
+   "f": 2442,
+   "span": 33
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 81.578,
+   "f": 2447,
+   "span": 33
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 81.748,
+   "f": 2452,
+   "span": 33
+  },
+  {
+   "w": "collided",
+   "raw": "collided",
+   "t": 82.255,
+   "f": 2468,
+   "span": 33
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 82.763,
+   "f": 2483,
+   "span": 33
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 82.932,
+   "f": 2488,
+   "span": 33
+  },
+  {
+   "w": "opposite",
+   "raw": "opposite",
+   "t": 83.101,
+   "f": 2493,
+   "span": 33
+  },
+  {
+   "w": "side",
+   "raw": "side",
+   "t": 83.609,
+   "f": 2508,
+   "span": 33
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 83.778,
+   "f": 2513,
+   "span": 33
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 83.947,
+   "f": 2518,
+   "span": 33
+  },
+  {
+   "w": "globe",
+   "raw": "globe,",
+   "t": 84.116,
+   "f": 2523,
+   "span": 33
+  },
+  {
+   "w": "both",
+   "raw": "both",
+   "t": 84.286,
+   "f": 2529,
+   "span": 33
+  },
+  {
+   "w": "claiming",
+   "raw": "claiming",
+   "t": 84.455,
+   "f": 2534,
+   "span": 33
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 84.793,
+   "f": 2544,
+   "span": 33
+  },
+  {
+   "w": "moluccas",
+   "raw": "Moluccas.",
+   "t": 84.962,
+   "f": 2549,
+   "span": 33
+  },
+  {
+   "w": "on",
+   "raw": "On",
+   "t": 85.93,
+   "f": 2578,
+   "span": 34
+  },
+  {
+   "w": "april",
+   "raw": "April",
+   "t": 86.213,
+   "f": 2586,
+   "span": 34
+  },
+  {
+   "w": "22",
+   "raw": "22,",
+   "t": 86.778,
+   "f": 2603,
+   "span": 34
+  },
+  {
+   "w": "1529",
+   "raw": "1529,",
+   "t": 87.23,
+   "f": 2617,
+   "span": 35
+  },
+  {
+   "w": "they",
+   "raw": "they",
+   "t": 88.329,
+   "f": 2650,
+   "span": 35
+  },
+  {
+   "w": "signed",
+   "raw": "signed",
+   "t": 88.512,
+   "f": 2655,
+   "span": 35
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 88.878,
+   "f": 2666,
+   "span": 35
+  },
+  {
+   "w": "treaty",
+   "raw": "Treaty",
+   "t": 89.062,
+   "f": 2672,
+   "span": 35
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 89.428,
+   "f": 2683,
+   "span": 35
+  },
+  {
+   "w": "zaragoza",
+   "raw": "Zaragoza,",
+   "t": 89.611,
+   "f": 2688,
+   "span": 35
+  },
+  {
+   "w": "drawing",
+   "raw": "drawing",
+   "t": 90.344,
+   "f": 2710,
+   "span": 35
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 90.71,
+   "f": 2721,
+   "span": 35
+  },
+  {
+   "w": "second",
+   "raw": "second",
+   "t": 90.893,
+   "f": 2727,
+   "span": 35
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 91.259,
+   "f": 2738,
+   "span": 35
+  },
+  {
+   "w": "2975",
+   "raw": "297.5",
+   "t": 91.443,
+   "f": 2743,
+   "span": 35
+  },
+  {
+   "w": "leagues",
+   "raw": "leagues",
+   "t": 92.908,
+   "f": 2787,
+   "span": 35
+  },
+  {
+   "w": "east",
+   "raw": "east",
+   "t": 93.274,
+   "f": 2798,
+   "span": 35
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 93.457,
+   "f": 2804,
+   "span": 35
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 93.641,
+   "f": 2809,
+   "span": 35
+  },
+  {
+   "w": "islands",
+   "raw": "islands.",
+   "t": 93.824,
+   "f": 2815,
+   "span": 35
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 94.65,
+   "f": 2840,
+   "span": 36
+  },
+  {
+   "w": "paid",
+   "raw": "paid",
+   "t": 95.241,
+   "f": 2857,
+   "span": 36
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 95.439,
+   "f": 2863,
+   "span": 36
+  },
+  {
+   "w": "350000",
+   "raw": "350,000",
+   "t": 95.636,
+   "f": 2869,
+   "span": 36
+  },
+  {
+   "w": "gold",
+   "raw": "gold",
+   "t": 97.016,
+   "f": 2910,
+   "span": 36
+  },
+  {
+   "w": "ducats",
+   "raw": "ducats",
+   "t": 97.213,
+   "f": 2916,
+   "span": 36
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 97.607,
+   "f": 2928,
+   "span": 36
+  },
+  {
+   "w": "keep",
+   "raw": "keep",
+   "t": 97.804,
+   "f": 2934,
+   "span": 36
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 98.001,
+   "f": 2940,
+   "span": 36
+  },
+  {
+   "w": "spice",
+   "raw": "Spice",
+   "t": 98.199,
+   "f": 2946,
+   "span": 36
+  },
+  {
+   "w": "islands",
+   "raw": "Islands.",
+   "t": 98.396,
+   "f": 2952,
+   "span": 36
+  },
+  {
+   "w": "back",
+   "raw": "Back",
+   "t": 99.25,
+   "f": 2978,
+   "span": 37
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 99.405,
+   "f": 2982,
+   "span": 37
+  },
+  {
+   "w": "south",
+   "raw": "South",
+   "t": 99.559,
+   "f": 2987,
+   "span": 37
+  },
+  {
+   "w": "america",
+   "raw": "America,",
+   "t": 99.714,
+   "f": 2991,
+   "span": 37
+  },
+  {
+   "w": "portuguese",
+   "raw": "Portuguese",
+   "t": 100.333,
+   "f": 3010,
+   "span": 37
+  },
+  {
+   "w": "expeditions",
+   "raw": "expeditions",
+   "t": 100.797,
+   "f": 3024,
+   "span": 37
+  },
+  {
+   "w": "pushed",
+   "raw": "pushed",
+   "t": 101.416,
+   "f": 3042,
+   "span": 37
+  },
+  {
+   "w": "far",
+   "raw": "far",
+   "t": 101.726,
+   "f": 3052,
+   "span": 37
+  },
+  {
+   "w": "west",
+   "raw": "west",
+   "t": 101.881,
+   "f": 3056,
+   "span": 37
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 102.035,
+   "f": 3061,
+   "span": 37
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 102.19,
+   "f": 3066,
+   "span": 37
+  },
+  {
+   "w": "1494",
+   "raw": "1494",
+   "t": 102.345,
+   "f": 3070,
+   "span": 37
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 103.273,
+   "f": 3098,
+   "span": 37
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 103.428,
+   "f": 3103,
+   "span": 37
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 103.737,
+   "f": 3112,
+   "span": 37
+  },
+  {
+   "w": "amazon",
+   "raw": "Amazon",
+   "t": 103.892,
+   "f": 3117,
+   "span": 37
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 104.356,
+   "f": 3131,
+   "span": 37
+  },
+  {
+   "w": "interior",
+   "raw": "interior.",
+   "t": 104.511,
+   "f": 3135,
+   "span": 37
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 105.6,
+   "f": 3168,
+   "span": 38
+  },
+  {
+   "w": "1749",
+   "raw": "1749,",
+   "t": 105.774,
+   "f": 3173,
+   "span": 38
+  },
+  {
+   "w": "diplomat",
+   "raw": "diplomat",
+   "t": 106.82,
+   "f": 3205,
+   "span": 38
+  },
+  {
+   "w": "alexandre",
+   "raw": "Alexandre",
+   "t": 107.343,
+   "f": 3220,
+   "span": 38
+  },
+  {
+   "w": "de",
+   "raw": "de",
+   "t": 107.866,
+   "f": 3236,
+   "span": 38
+  },
+  {
+   "w": "gusmao",
+   "raw": "Gusmao",
+   "t": 108.04,
+   "f": 3241,
+   "span": 38
+  },
+  {
+   "w": "brought",
+   "raw": "brought",
+   "t": 108.389,
+   "f": 3252,
+   "span": 38
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 108.563,
+   "f": 3257,
+   "span": 38
+  },
+  {
+   "w": "detailed",
+   "raw": "detailed",
+   "t": 108.737,
+   "f": 3262,
+   "span": 38
+  },
+  {
+   "w": "map",
+   "raw": "map",
+   "t": 109.26,
+   "f": 3278,
+   "span": 38
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 109.434,
+   "f": 3283,
+   "span": 38
+  },
+  {
+   "w": "madrid",
+   "raw": "Madrid",
+   "t": 109.609,
+   "f": 3288,
+   "span": 38
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 109.957,
+   "f": 3299,
+   "span": 38
+  },
+  {
+   "w": "prove",
+   "raw": "prove",
+   "t": 110.131,
+   "f": 3304,
+   "span": 38
+  },
+  {
+   "w": "settlers",
+   "raw": "settlers",
+   "t": 110.306,
+   "f": 3309,
+   "span": 38
+  },
+  {
+   "w": "already",
+   "raw": "already",
+   "t": 110.654,
+   "f": 3320,
+   "span": 38
+  },
+  {
+   "w": "lived",
+   "raw": "lived",
+   "t": 111.177,
+   "f": 3335,
+   "span": 38
+  },
+  {
+   "w": "there",
+   "raw": "there.",
+   "t": 111.526,
+   "f": 3346,
+   "span": 38
+  },
+  {
+   "w": "under",
+   "raw": "Under",
+   "t": 112.17,
+   "f": 3365,
+   "span": 39
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 112.459,
+   "f": 3374,
+   "span": 39
+  },
+  {
+   "w": "1750",
+   "raw": "1750",
+   "t": 112.604,
+   "f": 3378,
+   "span": 39
+  },
+  {
+   "w": "treaty",
+   "raw": "Treaty",
+   "t": 113.327,
+   "f": 3400,
+   "span": 39
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 113.616,
+   "f": 3408,
+   "span": 39
+  },
+  {
+   "w": "madrid",
+   "raw": "Madrid,",
+   "t": 113.761,
+   "f": 3413,
+   "span": 39
+  },
+  {
+   "w": "actual",
+   "raw": "actual",
+   "t": 114.25,
+   "f": 3428,
+   "span": 40
+  },
+  {
+   "w": "settlement",
+   "raw": "settlement",
+   "t": 114.519,
+   "f": 3436,
+   "span": 40
+  },
+  {
+   "w": "replaced",
+   "raw": "replaced",
+   "t": 114.921,
+   "f": 3448,
+   "span": 40
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 115.324,
+   "f": 3460,
+   "span": 40
+  },
+  {
+   "w": "old",
+   "raw": "old",
+   "t": 115.459,
+   "f": 3464,
+   "span": 40
+  },
+  {
+   "w": "meridian",
+   "raw": "meridian.",
+   "t": 115.593,
+   "f": 3468,
+   "span": 40
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 116.62,
+   "f": 3499,
+   "span": 41
+  },
+  {
+   "w": "gave",
+   "raw": "gave",
+   "t": 117.136,
+   "f": 3514,
+   "span": 41
+  },
+  {
+   "w": "up",
+   "raw": "up",
+   "t": 117.309,
+   "f": 3519,
+   "span": 41
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 117.481,
+   "f": 3524,
+   "span": 41
+  },
+  {
+   "w": "coastal",
+   "raw": "coastal",
+   "t": 117.653,
+   "f": 3530,
+   "span": 41
+  },
+  {
+   "w": "outpost",
+   "raw": "outpost",
+   "t": 117.997,
+   "f": 3540,
+   "span": 41
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 118.341,
+   "f": 3550,
+   "span": 41
+  },
+  {
+   "w": "uruguay",
+   "raw": "Uruguay,",
+   "t": 118.514,
+   "f": 3555,
+   "span": 41
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 119.25,
+   "f": 3578,
+   "span": 42
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 119.423,
+   "f": 3583,
+   "span": 42
+  },
+  {
+   "w": "recognized",
+   "raw": "recognized",
+   "t": 119.596,
+   "f": 3588,
+   "span": 42
+  },
+  {
+   "w": "portugals",
+   "raw": "Portugal's",
+   "t": 120.115,
+   "f": 3603,
+   "span": 42
+  },
+  {
+   "w": "vast",
+   "raw": "vast",
+   "t": 120.635,
+   "f": 3619,
+   "span": 42
+  },
+  {
+   "w": "interior",
+   "raw": "interior.",
+   "t": 120.808,
+   "f": 3624,
+   "span": 42
+  },
+  {
+   "w": "spain",
+   "raw": "Spain",
+   "t": 121.96,
+   "f": 3659,
+   "span": 43
+  },
+  {
+   "w": "kept",
+   "raw": "kept",
+   "t": 122.153,
+   "f": 3665,
+   "span": 43
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 122.346,
+   "f": 3670,
+   "span": 43
+  },
+  {
+   "w": "silver",
+   "raw": "silver",
+   "t": 122.539,
+   "f": 3676,
+   "span": 43
+  },
+  {
+   "w": "lands",
+   "raw": "lands",
+   "t": 122.925,
+   "f": 3688,
+   "span": 43
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 123.118,
+   "f": 3694,
+   "span": 43
+  },
+  {
+   "w": "peru",
+   "raw": "Peru",
+   "t": 123.312,
+   "f": 3699,
+   "span": 43
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 123.698,
+   "f": 3711,
+   "span": 43
+  },
+  {
+   "w": "mexico",
+   "raw": "Mexico.",
+   "t": 123.891,
+   "f": 3717,
+   "span": 43
+  },
+  {
+   "w": "portugal",
+   "raw": "Portugal",
+   "t": 124.93,
+   "f": 3748,
+   "span": 44
+  },
+  {
+   "w": "kept",
+   "raw": "kept",
+   "t": 125.42,
+   "f": 3763,
+   "span": 44
+  },
+  {
+   "w": "half",
+   "raw": "half",
+   "t": 125.583,
+   "f": 3768,
+   "span": 44
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 125.747,
+   "f": 3772,
+   "span": 44
+  },
+  {
+   "w": "continent",
+   "raw": "continent.",
+   "t": 125.91,
+   "f": 3777,
+   "span": 44
+  },
+  {
+   "w": "all",
+   "raw": "All",
+   "t": 126.86,
+   "f": 3806,
+   "span": 45
+  },
+  {
+   "w": "because",
+   "raw": "because",
+   "t": 127.02,
+   "f": 3811,
+   "span": 45
+  },
+  {
+   "w": "two",
+   "raw": "two",
+   "t": 127.339,
+   "f": 3820,
+   "span": 45
+  },
+  {
+   "w": "kingdoms",
+   "raw": "kingdoms",
+   "t": 127.498,
+   "f": 3825,
+   "span": 45
+  },
+  {
+   "w": "drew",
+   "raw": "drew",
+   "t": 127.817,
+   "f": 3835,
+   "span": 45
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 127.977,
+   "f": 3839,
+   "span": 45
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 128.296,
+   "f": 3849,
+   "span": 45
+  },
+  {
+   "w": "across",
+   "raw": "across",
+   "t": 128.455,
+   "f": 3854,
+   "span": 45
+  },
+  {
+   "w": "an",
+   "raw": "an",
+   "t": 128.775,
+   "f": 3863,
+   "span": 45
+  },
+  {
+   "w": "ocean",
+   "raw": "ocean",
+   "t": 128.934,
+   "f": 3868,
+   "span": 45
+  },
+  {
+   "w": "they",
+   "raw": "they",
+   "t": 129.253,
+   "f": 3878,
+   "span": 45
+  },
+  {
+   "w": "had",
+   "raw": "had",
+   "t": 129.413,
+   "f": 3882,
+   "span": 45
+  },
+  {
+   "w": "barely",
+   "raw": "barely",
+   "t": 129.572,
+   "f": 3887,
+   "span": 45
+  },
+  {
+   "w": "mapped",
+   "raw": "mapped.",
+   "t": 130.051,
+   "f": 3902,
+   "span": 45
+  }
+ ],
+ "beats": [
+  0,
+  2,
+  4,
+  6,
+  9,
+  11,
+  13,
+  18,
+  20,
+  21,
+  24,
+  26,
+  28,
+  31,
+  33,
+  34,
+  36,
+  37,
+  38,
+  39,
+  41,
+  43,
+  45
+ ],
+ "spans": [
+  [
+   0.05,
+   1.46,
+   "Brazil speaks Portuguese."
+  ],
+  [
+   1.92,
+   4.57,
+   "Almost every other country in South America speaks Spanish."
+  ],
+  [
+   5.03,
+   6.99,
+   "The reason starts in 1492,"
+  ],
+  [
+   7.14,
+   9.26,
+   "when Christopher Columbus sailed west for Spain."
+  ],
+  [
+   9.73,
+   12.5,
+   "Portugal had already spent decades exploring Africa's coast,"
+  ],
+  [
+   12.71,
+   14.88,
+   "and both kingdoms claimed the new Atlantic routes."
+  ],
+  [
+   15.34,
+   16.8,
+   "In May 1493,"
+  ],
+  [
+   16.95,
+   18.76,
+   "Pope Alexander VI tried to settle it,"
+  ],
+  [
+   19.02,
+   21.6,
+   "drawing a line 100 leagues west of Cape Verde."
+  ],
+  [
+   22.07,
+   23.75,
+   "Spain got everything west of that line."
+  ],
+  [
+   24.22,
+   25.34,
+   "Portugal got the east."
+  ],
+  [
+   25.8,
+   27.92,
+   "Portugal's King John II hated the deal,"
+  ],
+  [
+   28.11,
+   30.13,
+   "wanting more ocean room to round Africa."
+  ],
+  [
+   30.59,
+   31.37,
+   "On June 7,"
+  ],
+  [
+   31.62,
+   32.72,
+   "1494,"
+  ],
+  [
+   32.86,
+   34.35,
+   "diplomats met in Tordesillas,"
+  ],
+  [
+   34.49,
+   34.87,
+   "Spain,"
+  ],
+  [
+   35.08,
+   36.63,
+   "and pushed the line further west."
+  ],
+  [
+   37.09,
+   40.42,
+   "The new boundary sat 370 leagues west of Cape Verde,"
+  ],
+  [
+   40.63,
+   43.48,
+   "roughly 2,100 kilometers into the Atlantic."
+  ],
+  [
+   43.94,
+   48.55,
+   "Neither kingdom realized that shifted meridian sliced straight through the eastern bulge of South America."
+  ],
+  [
+   49.02,
+   51.09,
+   "Six years later,"
+  ],
+  [
+   51.31,
+   52.01,
+   "on April 22,"
+  ],
+  [
+   52.25,
+   55.98,
+   "1500, Pedro Alvares Cabral reached Porto Seguro and claimed the coast for Portugal."
+  ],
+  [
+   56.44,
+   57.94,
+   "Early settlements clung to the shore,"
+  ],
+  [
+   58.13,
+   60.68,
+   "because everything west of that line legally belonged to Spain."
+  ],
+  [
+   61.14,
+   62.45,
+   "Then in 1519,"
+  ],
+  [
+   62.62,
+   66.85,
+   "Ferdinand Magellan sailed west from Seville to find a back door to Asia's Spice Islands."
+  ],
+  [
+   67.31,
+   70.36,
+   "His fleet threaded South America's southern strait in 1520,"
+  ],
+  [
+   70.56,
+   71.35,
+   "crossed the Pacific,"
+  ],
+  [
+   71.58,
+   73.9,
+   "and reached the Philippines in 1521."
+  ],
+  [
+   74.36,
+   76.88,
+   "Magellan was killed there,"
+  ],
+  [
+   77.12,
+   80.78,
+   "yet one surviving ship, the Victoria, reached the Moluccas and returned to Spain in 1522."
+  ],
+  [
+   81.24,
+   85.47,
+   "Now Spain and Portugal collided on the opposite side of the globe, both claiming the Moluccas."
+  ],
+  [
+   85.93,
+   87.06,
+   "On April 22,"
+  ],
+  [
+   87.23,
+   94.19,
+   "1529, they signed the Treaty of Zaragoza, drawing a second line 297.5 leagues east of the islands."
+  ],
+  [
+   94.65,
+   98.79,
+   "Portugal paid Spain 350,000 gold ducats to keep the Spice Islands."
+  ],
+  [
+   99.25,
+   105.13,
+   "Back in South America, Portuguese expeditions pushed far west of the 1494 line into the Amazon and interior."
+  ],
+  [
+   105.6,
+   111.7,
+   "In 1749, diplomat Alexandre de Gusmao brought a detailed map to Madrid to prove settlers already lived there."
+  ],
+  [
+   112.17,
+   114.05,
+   "Under the 1750 Treaty of Madrid,"
+  ],
+  [
+   114.25,
+   116.13,
+   "actual settlement replaced the old meridian."
+  ],
+  [
+   116.62,
+   119.03,
+   "Portugal gave up a coastal outpost in Uruguay,"
+  ],
+  [
+   119.25,
+   121.5,
+   "and Spain recognized Portugal's vast interior."
+  ],
+  [
+   121.96,
+   124.47,
+   "Spain kept the silver lands of Peru and Mexico."
+  ],
+  [
+   124.93,
+   126.4,
+   "Portugal kept half a continent."
+  ],
+  [
+   126.86,
+   130.37,
+   "All because two kingdoms drew one line across an ocean they had barely mapped."
+  ]
+ ],
+ "duration": 130.44
+}
